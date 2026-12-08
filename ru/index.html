@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Кадрик собирает похожие снимки в группы и подсказывает, какой кадр оставить. Всё остаётся на твоём устройстве.">
+<meta name="description" content="Кадрик находит похожие снимки на твоём устройстве и подсказывает, какой оставить. Сравни кадры рядом и выбери свой.">
 <title>Кадрик — найди лучший кадр из серии</title>
 <link rel="stylesheet" href="../style.css">
-<link rel="icon" href="../kadrik.png" type="image/png">
+<link rel="icon" href="../images/icon.png" type="image/png">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#content">К содержанию</a>
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-current="page">Кадрик</a>
+    <a class="brand" href="index.html" aria-current="page"><img src="../images/icon.png" alt="" width="32" height="32">Кадрик</a>
     <nav aria-label="Кадрик">
       <a href="privacy.html">Политика</a>
       <a href="support.html">Поддержка</a>
@@ -24,34 +24,48 @@
 </header>
 <main id="content" class="wrap">
 <div class="hero">
-  <img src="../kadrik.png" width="336" height="560" alt="Маскот Кадрика: маленькая фигурка в накидке с капюшоном из фотографий, в руке лупа">
-  <h1>Кадрик</h1>
-  <p class="tagline">Лучший кадр серии — и почему</p>
+  <div class="hero-copy">
+    <h1>Лучший кадр серии — и почему</h1>
+    <p>Кадрик соберёт похожие снимки и отметит один звёздочкой. Покажет, где лицо резче или у всех открыты глаза. А какой кадр оставить, решаешь ты.</p>
+    <div class="platform-links"><a href="#iphone">Для iPhone</a><a href="#mac">Для Mac</a></div>
+  </div>
+  <div class="prints">
+    <div class="print behind" aria-hidden="true"><img src="../images/frame-4011.jpg" alt="" width="1340" height="920"></div>
+    <figure class="print front"><img src="../images/frame-4010.jpg" alt="Цветы на набережной в вечернем свете, на другом берегу видны башни." width="1340" height="920">
+      <figcaption><span><span class="star" aria-hidden="true">★</span> Выбор Кадрика</span><small>IMG_4010</small></figcaption>
+    </figure>
+  </div>
 </div>
-<div class="platforms">
-  <section>
-    <h2>Кадрик для iPhone</h2>
-    <p>Когда от одной прогулки остаются десятки похожих снимков, Кадрик собирает их в группы и отмечает звёздочкой тот кадр, который стоит оставить. Подсказка объясняет выбор, а решение остаётся за тобой.</p>
-    <p class="note">Нужна iOS 26 или новее.</p>
-  </section>
-  <section>
-    <h2>Кадрик для Mac</h2>
-    <p>После отпуска на Mac остаются сотни похожих снимков. Кадрик собирает их в группы и отмечает звёздочкой кадр, который стоит оставить. Рядом написано почему: «глаза у всех открыты», «выше разрешение», «оригинал уменьшенной копии». Подсказка объясняет выбор, а решение остаётся за тобой.</p>
-    <p class="note">Нужен Mac с процессором Apple и macOS 26.</p>
-  </section>
+<section id="iphone" class="showcase iphone">
+  <div class="story">
+    <p class="device">Кадрик для iPhone</p>
+    <h2>Два кадра. Разница в деталях.</h2>
+    <p>Открой группу и увеличь снимок. Оба кадра двигаются вместе, и можно сравнить одно и то же лицо или отражение в воде. Отметь лишние. Когда решишь их удалить, iPhone попросит подтверждение.</p>
+    <p class="requires">Нужна iOS 26 или новее.</p>
+  </div>
+  <div class="phones">
+    <a href="../images/ru-feed.jpg"><img src="../images/ru-feed.jpg" alt="Лента на iPhone. Кадрик собрал похожие виды набережной и отметил один снимок звёздочкой." width="660" height="1434" loading="lazy"></a>
+    <a href="../images/ru-pair.jpg"><img src="../images/ru-pair.jpg" alt="Сравнение на iPhone. На обоих снимках набережной увеличено одно и то же отражение." width="660" height="1434" loading="lazy"></a>
+  </div>
+</section>
+<section id="mac" class="showcase mac">
+  <div class="story">
+    <p class="device">Кадрик для Mac</p>
+    <h2>Вся серия рядом, на большом экране.</h2>
+    <p>Открой папку из Finder или медиатеку «Фото» и сравни снимки рядом. Лишние файлы из папки можно отправить в Корзину, а если передумаешь — вернуть нажатием ⌘Z.</p>
+    <p class="requires">Нужен Mac с процессором Apple и macOS 26.</p>
+  </div>
+  <a class="mac-screen" href="../images/ru-mac.jpg">
+    <img src="../images/ru-mac.jpg" alt="Сравнение на Mac. Два вида набережной открыты рядом, под ними лента из трёх кадров." width="1728" height="1080" loading="lazy">
+  </a>
+</section>
+<div class="resources">
+  <section><h2>Снимки остаются у тебя</h2><p>В Кадрике нет аккаунтов, рекламы, аналитики и отслеживания. Он ищет и сравнивает снимки на твоём устройстве. Подробности — в <a href="privacy.html">политике конфиденциальности</a>.</p></section>
+  <section><h2>Помощь</h2><p>На <a href="support.html">странице поддержки</a> — как обратиться за помощью, изменить доступ к снимкам и как вернуть удалённый кадр.</p></section>
 </div>
-<section>
-  <h2>Снимки остаются у тебя</h2>
-  <p>В Кадрике нет аккаунтов, рекламы, аналитики и отслеживания. Он ищет и сравнивает снимки на твоём устройстве. Подробности — в <a href="privacy.html">политике конфиденциальности</a>.</p>
-</section>
-<section>
-  <h2>Как это сделано</h2>
-  <p>Кадрик сделала <strong>Katherine Mironova вместе с ИИ</strong>: с Claude (Anthropic) и GPT (OpenAI Codex). Katherine — разработчица с 2018 года; приложение сделано под её руководством ИИ-агентами.</p>
-  <p>Katherine вела продукт и разработку: что приложение делает и чего намеренно не делает, решение на каждой развилке и приёмка на живых фотографиях. Агенты писали код под её руководством, по конвенциям Apple: системные компоненты прежде своих, Human Interface Guidelines и приложение, которое помогает решать, но само ничего не удаляет.</p>
-</section>
-<section>
-  <h2>Помощь</h2>
-  <p>На <a href="support.html">странице поддержки</a> — как обратиться за помощью, изменить доступ к снимкам и как вернуть удалённый кадр.</p>
+<section class="about">
+  <img src="../kadrik.png" width="336" height="560" alt="" loading="lazy">
+  <div><h2>Как это сделано</h2><p><strong>Katherine Mironova</strong> создала Кадрика с Claude (Anthropic) и Codex (OpenAI). Она работает разработчицей с 2018 года. В Кадрике Katherine принимала продуктовые решения и проверяла подсказки на своих фотографиях.</p></div>
 </section>
 </main>
 <footer class="site">
